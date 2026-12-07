@@ -1,0 +1,25 @@
+{
+  "trial": 18,
+  "validation_mse": 0.006174916909790216,
+  "parameters": {
+    "layers": 1,
+    "units": [
+      512
+    ],
+    "candidate_activation": [
+      "linear"
+    ],
+    "state_activation": [
+      "leaky_relu"
+    ],
+    "gate_activation": [
+      "sigmoid"
+    ],
+    "head_dropout": 0.4529935622674731,
+    "attention_units": 512,
+    "attention_score": "bahdanau",
+    "attention_energy_activation": "elu",
+    "attention_fusion_activation": "tanh"
+  },
+  "selection_scope": "this_site_validation_only"
+}

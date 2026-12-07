@@ -1,0 +1,25 @@
+{
+  "trial": 12,
+  "validation_mse": 0.00782859683872224,
+  "parameters": {
+    "layers": 1,
+    "units": [
+      512
+    ],
+    "candidate_activation": [
+      "relu"
+    ],
+    "state_activation": [
+      "linear"
+    ],
+    "gate_activation": [
+      "hard_sigmoid"
+    ],
+    "head_dropout": 0.1960245133635451,
+    "attention_units": 256,
+    "attention_score": "luong",
+    "attention_energy_activation": "linear",
+    "attention_fusion_activation": "linear"
+  },
+  "selection_scope": "this_site_validation_only"
+}

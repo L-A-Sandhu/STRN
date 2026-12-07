@@ -1,0 +1,10 @@
+{
+  "repository": "https://github.com/philipperemy/keras-tcn",
+  "commit": "7576256b8b2a138b88ae2483b8616681686e424f",
+  "core_source_modified": false,
+  "sha256": {
+    "tcn/tcn.py": "e7ba016be00398180efc4f9655d5660434af39803b10cacbe3eed0962a1b20e6",
+    "tcn/__init__.py": "164897fccf827c7da52585750e9a7c76ab163d13449e1c8c63452df8b5d5857b",
+    "LICENSE": "6acb210afcf5c6ca7b1f6da82fb0097a10851d405ad607f82cb33cfe57558927"
+  }
+}

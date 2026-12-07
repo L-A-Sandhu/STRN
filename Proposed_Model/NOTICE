@@ -1,0 +1,7 @@
+Attention implementation adapted from philipperemy/keras-attention.
+Source: https://github.com/philipperemy/keras-attention
+Upstream authors: philipperemy, felixhao28.
+Upstream license: Apache License 2.0, included as LICENSE.keras-attention.
+
+Modifications include Keras 3 serialization, dynamic sequence lengths,
+padding masks, optional scores, and temporal activation paths.

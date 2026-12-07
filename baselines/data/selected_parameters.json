@@ -1,0 +1,1038 @@
+{
+  "cp_0342": {
+    "LSTM": {
+      "parameters": {
+        "layers": 1,
+        "units": [
+          256
+        ],
+        "candidate_activation": [
+          "softsign"
+        ],
+        "state_activation": [
+          "leaky_relu"
+        ],
+        "gate_activation": [
+          "hard_sigmoid"
+        ],
+        "head_dropout": 0.11016860554440697
+      },
+      "metrics": {
+        "rmse": 0.8761144577674121,
+        "mae": 0.6637400074299181,
+        "r2": 0.47686547138724167
+      }
+    },
+    "LSTM-A": {
+      "parameters": {
+        "layers": 1,
+        "units": [
+          512
+        ],
+        "candidate_activation": [
+          "relu"
+        ],
+        "state_activation": [
+          "linear"
+        ],
+        "gate_activation": [
+          "hard_sigmoid"
+        ],
+        "head_dropout": 0.18208930731869,
+        "attention_units": 256,
+        "attention_score": "luong",
+        "attention_energy_activation": "linear",
+        "attention_fusion_activation": "linear"
+      },
+      "metrics": {
+        "rmse": 0.8018891890017422,
+        "mae": 0.6009457355084769,
+        "r2": 0.5617515303011759
+      }
+    },
+    "TCN": {
+      "parameters": {
+        "nb_filters": 512,
+        "kernel_size": 5,
+        "nb_stacks": 1,
+        "dilation_extra_levels": 1,
+        "dropout_rate": 0.2080042481923012,
+        "head_dropout": 0.29359734164966356,
+        "activation": "mish",
+        "use_layer_norm": false,
+        "dilations": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ]
+      },
+      "metrics": {
+        "rmse": 0.9833082235528344,
+        "mae": 0.7450023306594366,
+        "r2": 0.3410218208420105
+      }
+    },
+    "TQNet": {
+      "parameters": {
+        "d_model": 512,
+        "dropout": 0.07196493658899362
+      },
+      "metrics": {
+        "rmse": 0.801836318241742,
+        "mae": 0.5783881938132589,
+        "r2": 0.5618093182502626
+      }
+    },
+    "iTransformer": {
+      "parameters": {
+        "d_model": 256,
+        "n_heads": 2,
+        "e_layers": 2,
+        "d_ff_ratio": 4,
+        "dropout": 0.001365868811686096,
+        "d_ff": 1024,
+        "activation": "gelu"
+      },
+      "metrics": {
+        "rmse": 0.7865470954671396,
+        "mae": 0.562761248021955,
+        "r2": 0.57836063094215
+      }
+    },
+    "PatchTST": {
+      "parameters": {
+        "d_model": 128,
+        "n_heads": 2,
+        "e_layers": 1,
+        "d_ff_ratio": 2,
+        "dropout": 0.0011390648461223063,
+        "d_ff": 256,
+        "activation": "gelu",
+        "patch_len": 8,
+        "stride": 4
+      },
+      "metrics": {
+        "rmse": 0.7864824097195484,
+        "mae": 0.5585350624036436,
+        "r2": 0.578429979456555
+      }
+    },
+    "TimeXer": {
+      "parameters": {
+        "d_model": 256,
+        "n_heads": 2,
+        "e_layers": 2,
+        "d_ff_ratio": 2,
+        "dropout": 0.001381851604024464,
+        "d_ff": 512,
+        "activation": "gelu",
+        "patch_len": 24
+      },
+      "metrics": {
+        "rmse": 0.7696843046872598,
+        "mae": 0.5459082001049633,
+        "r2": 0.5962458933750582
+      }
+    },
+    "Crossformer": {
+      "parameters": {
+        "d_model": 512,
+        "n_heads": 4,
+        "e_layers": 2,
+        "d_ff_ratio": 2,
+        "dropout": 0.1002872119372299,
+        "d_ff": 1024,
+        "activation": "gelu",
+        "seg_len": 3,
+        "win_size": 4,
+        "factor": 5
+      },
+      "metrics": {
+        "rmse": 0.7758966973873692,
+        "mae": 0.5482667675911472,
+        "r2": 0.5897019073524479
+      }
+    },
+    "WOA-VMD": {
+      "parameters": {
+        "max_depth": 2,
+        "learning_rate": 0.08878038451121033,
+        "n_estimators": 281,
+        "subsample": 0.7630994643437861
+      },
+      "metrics": {
+        "rmse": 0.7814401306525178,
+        "mae": 0.5608794704909171,
+        "r2": 0.5838181728275069
+      }
+    }
+  },
+  "up_0208": {
+    "LSTM": {
+      "parameters": {
+        "layers": 1,
+        "units": [
+          512
+        ],
+        "candidate_activation": [
+          "linear"
+        ],
+        "state_activation": [
+          "linear"
+        ],
+        "gate_activation": [
+          "sigmoid"
+        ],
+        "head_dropout": 0.2889509499334793
+      },
+      "metrics": {
+        "rmse": 0.5781384917269322,
+        "mae": 0.43279815702042806,
+        "r2": 0.7210060735320825
+      }
+    },
+    "LSTM-A": {
+      "parameters": {
+        "layers": 1,
+        "units": [
+          512
+        ],
+        "candidate_activation": [
+          "relu"
+        ],
+        "state_activation": [
+          "linear"
+        ],
+        "gate_activation": [
+          "hard_sigmoid"
+        ],
+        "head_dropout": 0.1960245133635451,
+        "attention_units": 256,
+        "attention_score": "luong",
+        "attention_energy_activation": "linear",
+        "attention_fusion_activation": "linear"
+      },
+      "metrics": {
+        "rmse": 0.5574706309784726,
+        "mae": 0.4133078527675065,
+        "r2": 0.7405970182126638
+      }
+    },
+    "TCN": {
+      "parameters": {
+        "nb_filters": 512,
+        "kernel_size": 5,
+        "nb_stacks": 1,
+        "dilation_extra_levels": 1,
+        "dropout_rate": 0.15231981202826092,
+        "head_dropout": 0.39348486746660294,
+        "activation": "mish",
+        "use_layer_norm": false,
+        "dilations": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ]
+      },
+      "metrics": {
+        "rmse": 0.663502374146658,
+        "mae": 0.5010285531695928,
+        "r2": 0.6325350328794337
+      }
+    },
+    "TQNet": {
+      "parameters": {
+        "d_model": 512,
+        "dropout": 0.07196493658899362
+      },
+      "metrics": {
+        "rmse": 0.534086565113163,
+        "mae": 0.39273135113293134,
+        "r2": 0.7619028013157798
+      }
+    },
+    "iTransformer": {
+      "parameters": {
+        "d_model": 512,
+        "n_heads": 8,
+        "e_layers": 1,
+        "d_ff_ratio": 2,
+        "dropout": 0.0925061929932381,
+        "d_ff": 1024,
+        "activation": "relu"
+      },
+      "metrics": {
+        "rmse": 0.5325898169165132,
+        "mae": 0.3865900306756746,
+        "r2": 0.7632354399559359
+      }
+    },
+    "PatchTST": {
+      "parameters": {
+        "d_model": 256,
+        "n_heads": 2,
+        "e_layers": 2,
+        "d_ff_ratio": 2,
+        "dropout": 0.037207178622018305,
+        "d_ff": 512,
+        "activation": "gelu",
+        "patch_len": 8,
+        "stride": 4
+      },
+      "metrics": {
+        "rmse": 0.5233501931251896,
+        "mae": 0.39081083854629206,
+        "r2": 0.7713791914565845
+      }
+    },
+    "TimeXer": {
+      "parameters": {
+        "d_model": 512,
+        "n_heads": 2,
+        "e_layers": 1,
+        "d_ff_ratio": 2,
+        "dropout": 0.009989151945619154,
+        "d_ff": 1024,
+        "activation": "gelu",
+        "patch_len": 24
+      },
+      "metrics": {
+        "rmse": 0.5234757409960032,
+        "mae": 0.3885946885570515,
+        "r2": 0.7712694893912537
+      }
+    },
+    "Crossformer": {
+      "parameters": {
+        "d_model": 512,
+        "n_heads": 4,
+        "e_layers": 1,
+        "d_ff_ratio": 2,
+        "dropout": 0.36314141887639345,
+        "d_ff": 1024,
+        "activation": "gelu",
+        "seg_len": 3,
+        "win_size": 4,
+        "factor": 3
+      },
+      "metrics": {
+        "rmse": 0.5319297534607855,
+        "mae": 0.3952751728866811,
+        "r2": 0.7638219430636112
+      }
+    },
+    "WOA-VMD": {
+      "parameters": {
+        "max_depth": 6,
+        "learning_rate": 0.029303589977541743,
+        "n_estimators": 362,
+        "subsample": 0.2
+      },
+      "metrics": {
+        "rmse": 0.5274018268567825,
+        "mae": 0.3826444402201345,
+        "r2": 0.7678256499660531
+      }
+    }
+  },
+  "up_0209": {
+    "LSTM": {
+      "parameters": {
+        "layers": 2,
+        "units": [
+          512,
+          512
+        ],
+        "candidate_activation": [
+          "linear",
+          "gelu"
+        ],
+        "state_activation": [
+          "leaky_relu",
+          "softsign"
+        ],
+        "gate_activation": [
+          "hard_sigmoid",
+          "hard_sigmoid"
+        ],
+        "head_dropout": 0.5068547108530184
+      },
+      "metrics": {
+        "rmse": 0.4793503592901072,
+        "mae": 0.36358883162266525,
+        "r2": 0.7601137796478246
+      }
+    },
+    "LSTM-A": {
+      "parameters": {
+        "layers": 1,
+        "units": [
+          512
+        ],
+        "candidate_activation": [
+          "linear"
+        ],
+        "state_activation": [
+          "leaky_relu"
+        ],
+        "gate_activation": [
+          "sigmoid"
+        ],
+        "head_dropout": 0.4529935622674731,
+        "attention_units": 512,
+        "attention_score": "bahdanau",
+        "attention_energy_activation": "elu",
+        "attention_fusion_activation": "tanh"
+      },
+      "metrics": {
+        "rmse": 0.4414024146987154,
+        "mae": 0.3342540580872978,
+        "r2": 0.796591734461986
+      }
+    },
+    "TCN": {
+      "parameters": {
+        "nb_filters": 512,
+        "kernel_size": 5,
+        "nb_stacks": 1,
+        "dilation_extra_levels": 1,
+        "dropout_rate": 0.15231981202826092,
+        "head_dropout": 0.39348486746660294,
+        "activation": "mish",
+        "use_layer_norm": false,
+        "dilations": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ]
+      },
+      "metrics": {
+        "rmse": 0.5487541420384265,
+        "mae": 0.4177087365946658,
+        "r2": 0.6856200721076121
+      }
+    },
+    "TQNet": {
+      "parameters": {
+        "d_model": 512,
+        "dropout": 0.07293664615691386
+      },
+      "metrics": {
+        "rmse": 0.4304649147408304,
+        "mae": 0.32315214254547486,
+        "r2": 0.8065473394303747
+      }
+    },
+    "iTransformer": {
+      "parameters": {
+        "d_model": 256,
+        "n_heads": 2,
+        "e_layers": 2,
+        "d_ff_ratio": 4,
+        "dropout": 0.007481828281901914,
+        "d_ff": 1024,
+        "activation": "gelu"
+      },
+      "metrics": {
+        "rmse": 0.4337131815632962,
+        "mae": 0.32721841190537637,
+        "r2": 0.8036167556747409
+      }
+    },
+    "PatchTST": {
+      "parameters": {
+        "d_model": 256,
+        "n_heads": 2,
+        "e_layers": 2,
+        "d_ff_ratio": 2,
+        "dropout": 0.037207178622018305,
+        "d_ff": 512,
+        "activation": "gelu",
+        "patch_len": 8,
+        "stride": 4
+      },
+      "metrics": {
+        "rmse": 0.4276333911327081,
+        "mae": 0.3242220736626547,
+        "r2": 0.809083965309002
+      }
+    },
+    "TimeXer": {
+      "parameters": {
+        "d_model": 512,
+        "n_heads": 2,
+        "e_layers": 1,
+        "d_ff_ratio": 2,
+        "dropout": 0.009989151945619154,
+        "d_ff": 1024,
+        "activation": "gelu",
+        "patch_len": 24
+      },
+      "metrics": {
+        "rmse": 0.43305020805140354,
+        "mae": 0.3258379096997536,
+        "r2": 0.8042166792430517
+      }
+    },
+    "Crossformer": {
+      "parameters": {
+        "d_model": 512,
+        "n_heads": 8,
+        "e_layers": 2,
+        "d_ff_ratio": 2,
+        "dropout": 0.24686750536133367,
+        "d_ff": 1024,
+        "activation": "gelu",
+        "seg_len": 3,
+        "win_size": 4,
+        "factor": 3
+      },
+      "metrics": {
+        "rmse": 0.42738619653101634,
+        "mae": 0.3227660191090795,
+        "r2": 0.8093046205430987
+      }
+    },
+    "WOA-VMD": {
+      "parameters": {
+        "max_depth": 6,
+        "learning_rate": 0.029303589977541743,
+        "n_estimators": 362,
+        "subsample": 0.2
+      },
+      "metrics": {
+        "rmse": 0.4362012263504841,
+        "mae": 0.3244437975984558,
+        "r2": 0.8013571435054652
+      }
+    }
+  },
+  "up_0215": {
+    "LSTM": {
+      "parameters": {
+        "layers": 2,
+        "units": [
+          256,
+          256
+        ],
+        "candidate_activation": [
+          "relu",
+          "linear"
+        ],
+        "state_activation": [
+          "tanh",
+          "gelu"
+        ],
+        "gate_activation": [
+          "sigmoid",
+          "hard_sigmoid"
+        ],
+        "head_dropout": 0.603531945783615
+      },
+      "metrics": {
+        "rmse": 0.18315554247242494,
+        "mae": 0.13831105813330188,
+        "r2": 0.472123919852959
+      }
+    },
+    "LSTM-A": {
+      "parameters": {
+        "layers": 1,
+        "units": [
+          512
+        ],
+        "candidate_activation": [
+          "linear"
+        ],
+        "state_activation": [
+          "leaky_relu"
+        ],
+        "gate_activation": [
+          "sigmoid"
+        ],
+        "head_dropout": 0.4529935622674731,
+        "attention_units": 512,
+        "attention_score": "bahdanau",
+        "attention_energy_activation": "elu",
+        "attention_fusion_activation": "tanh"
+      },
+      "metrics": {
+        "rmse": 0.1742716632474704,
+        "mae": 0.13073515573150762,
+        "r2": 0.5220907850846819
+      }
+    },
+    "TCN": {
+      "parameters": {
+        "nb_filters": 512,
+        "kernel_size": 5,
+        "nb_stacks": 1,
+        "dilation_extra_levels": 1,
+        "dropout_rate": 0.2080042481923012,
+        "head_dropout": 0.29359734164966356,
+        "activation": "mish",
+        "use_layer_norm": false,
+        "dilations": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ]
+      },
+      "metrics": {
+        "rmse": 0.19353039591904214,
+        "mae": 0.1467660512698175,
+        "r2": 0.4106270188057547
+      }
+    },
+    "TQNet": {
+      "parameters": {
+        "d_model": 512,
+        "dropout": 0.08132277019790311
+      },
+      "metrics": {
+        "rmse": 0.17414594094724203,
+        "mae": 0.1299637489019549,
+        "r2": 0.5227800787078422
+      }
+    },
+    "iTransformer": {
+      "parameters": {
+        "d_model": 512,
+        "n_heads": 8,
+        "e_layers": 2,
+        "d_ff_ratio": 2,
+        "dropout": 0.12737730347738996,
+        "d_ff": 1024,
+        "activation": "gelu"
+      },
+      "metrics": {
+        "rmse": 0.17403907177143638,
+        "mae": 0.13042411289913536,
+        "r2": 0.5233656157651159
+      }
+    },
+    "PatchTST": {
+      "parameters": {
+        "d_model": 128,
+        "n_heads": 2,
+        "e_layers": 1,
+        "d_ff_ratio": 2,
+        "dropout": 0.0011390648461223063,
+        "d_ff": 256,
+        "activation": "gelu",
+        "patch_len": 8,
+        "stride": 4
+      },
+      "metrics": {
+        "rmse": 0.1719327944595751,
+        "mae": 0.12837662069533798,
+        "r2": 0.5348325728257648
+      }
+    },
+    "TimeXer": {
+      "parameters": {
+        "d_model": 512,
+        "n_heads": 8,
+        "e_layers": 1,
+        "d_ff_ratio": 2,
+        "dropout": 0.009993163780271042,
+        "d_ff": 1024,
+        "activation": "gelu",
+        "patch_len": 24
+      },
+      "metrics": {
+        "rmse": 0.17268979428053333,
+        "mae": 0.1290488426170852,
+        "r2": 0.5307274007172922
+      }
+    },
+    "Crossformer": {
+      "parameters": {
+        "d_model": 512,
+        "n_heads": 8,
+        "e_layers": 1,
+        "d_ff_ratio": 2,
+        "dropout": 0.08948468434961701,
+        "d_ff": 1024,
+        "activation": "gelu",
+        "seg_len": 3,
+        "win_size": 4,
+        "factor": 3
+      },
+      "metrics": {
+        "rmse": 0.1713855455195566,
+        "mae": 0.12777328789859296,
+        "r2": 0.5377890449281585
+      }
+    },
+    "WOA-VMD": {
+      "parameters": {
+        "max_depth": 2,
+        "learning_rate": 0.08878038451121033,
+        "n_estimators": 281,
+        "subsample": 0.7630994643437861
+      },
+      "metrics": {
+        "rmse": 0.16900582026414984,
+        "mae": 0.12470782109460392,
+        "r2": 0.5505357285751933
+      }
+    }
+  },
+  "up_0216": {
+    "LSTM": {
+      "parameters": {
+        "layers": 1,
+        "units": [
+          512
+        ],
+        "candidate_activation": [
+          "softsign"
+        ],
+        "state_activation": [
+          "tanh"
+        ],
+        "gate_activation": [
+          "hard_sigmoid"
+        ],
+        "head_dropout": 0.4632970475052312
+      },
+      "metrics": {
+        "rmse": 0.9256890852646917,
+        "mae": 0.7175626769073323,
+        "r2": 0.5867380104098623
+      }
+    },
+    "LSTM-A": {
+      "parameters": {
+        "layers": 2,
+        "units": [
+          256,
+          512
+        ],
+        "candidate_activation": [
+          "relu",
+          "elu"
+        ],
+        "state_activation": [
+          "softsign",
+          "elu"
+        ],
+        "gate_activation": [
+          "hard_sigmoid",
+          "hard_sigmoid"
+        ],
+        "head_dropout": 0.14381692994567163,
+        "attention_units": 32,
+        "attention_score": "bahdanau",
+        "attention_energy_activation": "elu",
+        "attention_fusion_activation": "softsign"
+      },
+      "metrics": {
+        "rmse": 0.9226316994287552,
+        "mae": 0.7145679386944511,
+        "r2": 0.5894633634767827
+      }
+    },
+    "TCN": {
+      "parameters": {
+        "nb_filters": 512,
+        "kernel_size": 5,
+        "nb_stacks": 1,
+        "dilation_extra_levels": 1,
+        "dropout_rate": 0.18306153497796396,
+        "head_dropout": 0.2956959525087965,
+        "activation": "mish",
+        "use_layer_norm": false,
+        "dilations": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ]
+      },
+      "metrics": {
+        "rmse": 0.9663112398311319,
+        "mae": 0.757312389000719,
+        "r2": 0.5496717018120336
+      }
+    },
+    "TQNet": {
+      "parameters": {
+        "d_model": 512,
+        "dropout": 0.07196493658899362
+      },
+      "metrics": {
+        "rmse": 0.7823051527095852,
+        "mae": 0.584817272665729,
+        "r2": 0.7048467581546145
+      }
+    },
+    "iTransformer": {
+      "parameters": {
+        "d_model": 256,
+        "n_heads": 2,
+        "e_layers": 2,
+        "d_ff_ratio": 4,
+        "dropout": 0.001365868811686096,
+        "d_ff": 1024,
+        "activation": "gelu"
+      },
+      "metrics": {
+        "rmse": 0.7861290944941548,
+        "mae": 0.5875726536843611,
+        "r2": 0.7019542621693933
+      }
+    },
+    "PatchTST": {
+      "parameters": {
+        "d_model": 256,
+        "n_heads": 2,
+        "e_layers": 2,
+        "d_ff_ratio": 2,
+        "dropout": 0.037207178622018305,
+        "d_ff": 512,
+        "activation": "gelu",
+        "patch_len": 8,
+        "stride": 4
+      },
+      "metrics": {
+        "rmse": 0.7852501256678055,
+        "mae": 0.5875692039079075,
+        "r2": 0.7026203778458358
+      }
+    },
+    "TimeXer": {
+      "parameters": {
+        "d_model": 512,
+        "n_heads": 8,
+        "e_layers": 1,
+        "d_ff_ratio": 2,
+        "dropout": 0.009993163780271042,
+        "d_ff": 1024,
+        "activation": "gelu",
+        "patch_len": 24
+      },
+      "metrics": {
+        "rmse": 0.7746419611884795,
+        "mae": 0.5765152638587361,
+        "r2": 0.7106008755309683
+      }
+    },
+    "Crossformer": {
+      "parameters": {
+        "d_model": 512,
+        "n_heads": 4,
+        "e_layers": 1,
+        "d_ff_ratio": 2,
+        "dropout": 0.07608872358135167,
+        "d_ff": 1024,
+        "activation": "gelu",
+        "seg_len": 3,
+        "win_size": 4,
+        "factor": 3
+      },
+      "metrics": {
+        "rmse": 0.7677499373713566,
+        "mae": 0.5751542298071146,
+        "r2": 0.7157275610901753
+      }
+    },
+    "WOA-VMD": {
+      "parameters": {
+        "max_depth": 2,
+        "learning_rate": 0.10007730385264986,
+        "n_estimators": 317,
+        "subsample": 0.8601544121260716
+      },
+      "metrics": {
+        "rmse": 0.7928620413246785,
+        "mae": 0.6040494278140041,
+        "r2": 0.6968270645961
+      }
+    }
+  },
+  "up_0253": {
+    "LSTM": {
+      "parameters": {
+        "layers": 2,
+        "units": [
+          128,
+          64
+        ],
+        "candidate_activation": [
+          "softsign",
+          "elu"
+        ],
+        "state_activation": [
+          "leaky_relu",
+          "gelu"
+        ],
+        "gate_activation": [
+          "sigmoid",
+          "sigmoid"
+        ],
+        "head_dropout": 0.14946892655713262
+      },
+      "metrics": {
+        "rmse": 0.5694118938501931,
+        "mae": 0.45395692764947265,
+        "r2": 0.7103527291006397
+      }
+    },
+    "LSTM-A": {
+      "parameters": {
+        "layers": 1,
+        "units": [
+          512
+        ],
+        "candidate_activation": [
+          "linear"
+        ],
+        "state_activation": [
+          "leaky_relu"
+        ],
+        "gate_activation": [
+          "sigmoid"
+        ],
+        "head_dropout": 0.4529935622674731,
+        "attention_units": 512,
+        "attention_score": "bahdanau",
+        "attention_energy_activation": "elu",
+        "attention_fusion_activation": "tanh"
+      },
+      "metrics": {
+        "rmse": 0.5430498254477549,
+        "mae": 0.432340648558949,
+        "r2": 0.7365515007813361
+      }
+    },
+    "TCN": {
+      "parameters": {
+        "nb_filters": 128,
+        "kernel_size": 5,
+        "nb_stacks": 1,
+        "dilation_extra_levels": 1,
+        "dropout_rate": 0.11612564909704413,
+        "head_dropout": 0.5322669643417612,
+        "activation": "tanh",
+        "use_layer_norm": true,
+        "dilations": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ]
+      },
+      "metrics": {
+        "rmse": 0.7536303009841763,
+        "mae": 0.6126281366590269,
+        "r2": 0.492620313977848
+      }
+    },
+    "TQNet": {
+      "parameters": {
+        "d_model": 512,
+        "dropout": 0.16724160110681777
+      },
+      "metrics": {
+        "rmse": 0.48379694103992277,
+        "mae": 0.3706005995028299,
+        "r2": 0.7909055005705741
+      }
+    },
+    "iTransformer": {
+      "parameters": {
+        "d_model": 256,
+        "n_heads": 2,
+        "e_layers": 2,
+        "d_ff_ratio": 4,
+        "dropout": 0.001365868811686096,
+        "d_ff": 1024,
+        "activation": "gelu"
+      },
+      "metrics": {
+        "rmse": 0.4813189918801633,
+        "mae": 0.37094645656407155,
+        "r2": 0.7930419285108833
+      }
+    },
+    "PatchTST": {
+      "parameters": {
+        "d_model": 512,
+        "n_heads": 8,
+        "e_layers": 1,
+        "d_ff_ratio": 2,
+        "dropout": 0.11571816663673706,
+        "d_ff": 1024,
+        "activation": "relu",
+        "patch_len": 8,
+        "stride": 4
+      },
+      "metrics": {
+        "rmse": 0.4858906427324482,
+        "mae": 0.3743762507214235,
+        "r2": 0.789091810769178
+      }
+    },
+    "TimeXer": {
+      "parameters": {
+        "d_model": 512,
+        "n_heads": 2,
+        "e_layers": 1,
+        "d_ff_ratio": 2,
+        "dropout": 0.1155304654715926,
+        "d_ff": 1024,
+        "activation": "relu",
+        "patch_len": 8
+      },
+      "metrics": {
+        "rmse": 0.4826030065789967,
+        "mae": 0.3690696963039617,
+        "r2": 0.7919362515527666
+      }
+    },
+    "Crossformer": {
+      "parameters": {
+        "d_model": 512,
+        "n_heads": 4,
+        "e_layers": 1,
+        "d_ff_ratio": 2,
+        "dropout": 0.17133990434218713,
+        "d_ff": 1024,
+        "activation": "gelu",
+        "seg_len": 3,
+        "win_size": 4,
+        "factor": 3
+      },
+      "metrics": {
+        "rmse": 0.48373339786745273,
+        "mae": 0.3679382513593344,
+        "r2": 0.7909604230149672
+      }
+    },
+    "WOA-VMD": {
+      "parameters": {
+        "max_depth": 2,
+        "learning_rate": 0.10007730385264986,
+        "n_estimators": 317,
+        "subsample": 0.8601544121260716
+      },
+      "metrics": {
+        "rmse": 0.48568819034177535,
+        "mae": 0.37117414039569585,
+        "r2": 0.7892675292039875
+      }
+    }
+  }
+}

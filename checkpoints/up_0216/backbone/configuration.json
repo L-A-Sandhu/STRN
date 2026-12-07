@@ -1,0 +1,195 @@
+{
+  "site": "up_0216",
+  "family": "lstm_attention",
+  "variant": "proposed",
+  "parameters": {
+    "layers": 2,
+    "units": [
+      256,
+      512
+    ],
+    "candidate_activation": [
+      "relu",
+      "elu"
+    ],
+    "state_activation": [
+      "softsign",
+      "elu"
+    ],
+    "gate_activation": [
+      "hard_sigmoid",
+      "hard_sigmoid"
+    ],
+    "head_dropout": 0.14381692994567163,
+    "attention_units": 32,
+    "attention_score": "bahdanau",
+    "attention_energy_activation": "elu",
+    "attention_fusion_activation": "softsign"
+  },
+  "protocol": {
+    "data_protocol_version": 2,
+    "window_alignment": "shared_00_12_hour_grid",
+    "seed": 77,
+    "trials": 20,
+    "tuning_epochs": 15,
+    "tuning_patience": 3,
+    "tuning_lr": 0.0001,
+    "final_epochs": 500,
+    "final_patience": 12,
+    "final_lr": 0.0001,
+    "lr_patience": 3,
+    "lr_factor": 0.2,
+    "min_lr": 0.000001,
+    "batch_size": 256,
+    "lookback": 96,
+    "horizon": 12,
+    "stride": 12,
+    "margin": 0.1,
+    "memory": 96,
+    "scales": [
+      2,
+      8,
+      24,
+      48
+    ],
+    "precision": "float32",
+    "tf32": false,
+    "jit_compile": true,
+    "checkpoint_steps": 8,
+    "gpu_memory_mb": 10000,
+    "tuning_workers": 2,
+    "concurrency": "two_standard_TPE_workers_GPU0; sequential_matched_final_fits",
+    "final_normalization": "per_site_training_minmax",
+    "leaky_relu_slope": 0.1,
+    "search_space": {
+      "layers": [
+        1,
+        2
+      ],
+      "units_per_layer": [
+        16,
+        32,
+        64,
+        128,
+        256,
+        512
+      ],
+      "candidate_activation_per_layer": [
+        "tanh",
+        "sigmoid",
+        "softsign",
+        "relu",
+        "leaky_relu",
+        "elu",
+        "gelu",
+        "swish",
+        "mish",
+        "softplus",
+        "linear"
+      ],
+      "state_activation_per_layer": [
+        "tanh",
+        "sigmoid",
+        "softsign",
+        "relu",
+        "leaky_relu",
+        "elu",
+        "gelu",
+        "swish",
+        "mish",
+        "softplus",
+        "linear"
+      ],
+      "gate_activation_per_layer": [
+        "sigmoid",
+        "hard_sigmoid"
+      ],
+      "head_dropout": {
+        "low": 0,
+        "high": 0.7,
+        "continuous": true
+      },
+      "attention_units": [
+        8,
+        16,
+        32,
+        64,
+        128,
+        256,
+        512
+      ],
+      "attention_score": [
+        "bahdanau",
+        "luong"
+      ],
+      "attention_energy_activation": [
+        "tanh",
+        "sigmoid",
+        "softsign",
+        "relu",
+        "leaky_relu",
+        "elu",
+        "gelu",
+        "swish",
+        "mish",
+        "softplus",
+        "linear"
+      ],
+      "attention_fusion_activation": [
+        "tanh",
+        "sigmoid",
+        "softsign",
+        "relu",
+        "leaky_relu",
+        "elu",
+        "gelu",
+        "swish",
+        "mish",
+        "softplus",
+        "linear"
+      ]
+    },
+    "created": 1795933543.7601018,
+    "selection": "standard_models_only_per_site_validation"
+  },
+  "model_design": "compact_temporal_bundle",
+  "trained_weights_loaded": false,
+  "training_schedule": {
+    "seed": 77,
+    "start_percent": 10,
+    "increment_percent": 10,
+    "growth_patience": 3,
+    "lr_patience": 3,
+    "final_patience": 12,
+    "initial_lr": 0.0001,
+    "lr_factor": 0.2,
+    "min_lr": 0.000001,
+    "final_max_epochs": 500
+  },
+  "scaler": {
+    "Min": 0.09,
+    "Max": 12.319999999999999,
+    "feature_min": [
+      1816.2,
+      0.9,
+      0.9,
+      0,
+      0,
+      0.09
+    ],
+    "feature_max": [
+      2224.2,
+      13.2,
+      34.1,
+      25.3,
+      0,
+      12.319999999999999
+    ],
+    "training_rows": [
+      0,
+      42067
+    ],
+    "normalization": "per_site_training_minmax",
+    "margin": 0.1
+  }
+}

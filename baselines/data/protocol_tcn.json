@@ -1,0 +1,9 @@
+{
+  "input_columns": "calendar_and_wind",
+  "paper_input_columns": "wind_only",
+  "reuse_existing_plain_LSTM": true,
+  "tcn_repository": "https://github.com/philipperemy/keras-tcn",
+  "tcn_commit": "7576256b8b2a138b88ae2483b8616681686e424f",
+  "calibrate_baselines": false,
+  "calibration_policy": "No additional causal calibration for standard LSTM or TCN; paper retains its intrinsic VMD-LSTM residual model"
+}

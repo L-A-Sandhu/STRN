@@ -1,0 +1,29 @@
+{
+  "trial": 15,
+  "validation_mse": 0.007736971580532105,
+  "parameters": {
+    "layers": 2,
+    "units": [
+      256,
+      512
+    ],
+    "candidate_activation": [
+      "relu",
+      "elu"
+    ],
+    "state_activation": [
+      "softsign",
+      "elu"
+    ],
+    "gate_activation": [
+      "hard_sigmoid",
+      "hard_sigmoid"
+    ],
+    "head_dropout": 0.14381692994567163,
+    "attention_units": 32,
+    "attention_score": "bahdanau",
+    "attention_energy_activation": "elu",
+    "attention_fusion_activation": "softsign"
+  },
+  "selection_scope": "this_site_validation_only"
+}

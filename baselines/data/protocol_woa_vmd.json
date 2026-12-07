@@ -1,0 +1,60 @@
+{
+  "doi": "10.1016/j.renene.2026.125708",
+  "lookback": 96,
+  "horizon": 12,
+  "stride": 12,
+  "input": "Wind_Speed_C only",
+  "forecast_strategy": "Direct twelve-output XGBoost and five LSTM Dense(12) residual heads; no recursive prediction feedback",
+  "WOA": {
+    "population": 5,
+    "update_generations": 3,
+    "total_fitness_evaluations": 20,
+    "spiral_b": 1,
+    "seed": 77,
+    "bounds": {
+      "max_depth": [
+        1,
+        12
+      ],
+      "learning_rate": [
+        0.01,
+        0.3
+      ],
+      "n_estimators": [
+        100,
+        400
+      ],
+      "subsample": [
+        0.2,
+        1
+      ]
+    }
+  },
+  "VMD": {
+    "alpha": 2000,
+    "K": 5,
+    "DC": false,
+    "init": 1,
+    "tol": 1e-7,
+    "tau": 0
+  },
+  "LSTM": {
+    "units": 80,
+    "activation": "relu",
+    "recurrent_activation": "sigmoid",
+    "independent_modes": 5
+  },
+  "training": "project ordinary Adam MSE, batch256, LR1e-4 to1e-6, max500, patience12",
+  "additional_correction": false,
+  "paper_discrepancies": [
+    "Paper methods use10 historical observations and one-step output; adapted directly to96 inputs and12 simultaneous output values.",
+    "WOA population and iteration count are unreported;20 fitness evaluations match the project search budget.",
+    "Residual inference construction is unspecified; use causal rolling VMD of observed past residuals.",
+    "Table4 gives80-unit ReLU LSTM; standard Keras LSTM used. Printed gate equations include ambiguous peephole terms and a current-hidden-state candidate term; author code unavailable.",
+    "Paper batch32/50 epochs replaced by project standard fitting budget at user instruction.",
+    "VMD tau is unreported and set0; odd-length signals right-padded by repeating last observed value, then padding removed."
+  ],
+  "adaptation_version": "direct_v2",
+  "residual_protocol": "Past realized errors from frozen direct12 forecasts issued on the common12-hour grid. Input VMD uses past96 only. Training labels VMD(past96 + next12 TRAIN residuals), retaining final12 modes.",
+  "XGBoost_multi_strategy": "one_output_per_tree;12 ensembles share the selected hyperparameters"
+}

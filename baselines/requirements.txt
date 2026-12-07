@@ -1,0 +1,6 @@
+torch==2.5.1
+einops==0.8.1
+reformer-pytorch==1.4.4
+xgboost==3.2.0
+vmdpy==0.2
+tensorboard==2.19.0

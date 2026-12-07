@@ -1,0 +1,26 @@
+{
+  "Min": 0.09,
+  "Max": 11.33,
+  "feature_min": [
+    1816.2,
+    0.9,
+    0.9,
+    0.0,
+    0.0,
+    0.09
+  ],
+  "feature_max": [
+    2224.2,
+    13.2,
+    34.1,
+    25.3,
+    0.0,
+    11.33
+  ],
+  "training_rows": [
+    0,
+    42067
+  ],
+  "normalization": "per_site_training_minmax",
+  "margin": 0.1
+}

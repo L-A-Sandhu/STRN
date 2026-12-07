@@ -1,0 +1,357 @@
+[
+  {
+    "number": 0,
+    "state": "COMPLETE",
+    "value": 0.019996225667661332,
+    "parameters": {
+      "layers": 1,
+      "units_1": 128,
+      "candidate_activation_1": "leaky_relu",
+      "state_activation_1": "gelu",
+      "gate_activation_1": "sigmoid",
+      "head_dropout": 0.02524291700203771,
+      "attention_units": 8,
+      "attention_score": "luong",
+      "attention_fusion_activation": "mish"
+    }
+  },
+  {
+    "number": 1,
+    "state": "COMPLETE",
+    "value": 0.015295117974144916,
+    "parameters": {
+      "layers": 2,
+      "units_1": 32,
+      "candidate_activation_1": "elu",
+      "state_activation_1": "softplus",
+      "gate_activation_1": "sigmoid",
+      "units_2": 32,
+      "candidate_activation_2": "tanh",
+      "state_activation_2": "linear",
+      "gate_activation_2": "sigmoid",
+      "head_dropout": 0.03957214207866008,
+      "attention_units": 128,
+      "attention_score": "luong",
+      "attention_fusion_activation": "softplus"
+    }
+  },
+  {
+    "number": 2,
+    "state": "COMPLETE",
+    "value": 0.01421955700119791,
+    "parameters": {
+      "layers": 2,
+      "units_1": 64,
+      "candidate_activation_1": "tanh",
+      "state_activation_1": "sigmoid",
+      "gate_activation_1": "sigmoid",
+      "units_2": 16,
+      "candidate_activation_2": "mish",
+      "state_activation_2": "swish",
+      "gate_activation_2": "sigmoid",
+      "head_dropout": 0.055949185025516,
+      "attention_units": 256,
+      "attention_score": "bahdanau",
+      "attention_energy_activation": "relu",
+      "attention_fusion_activation": "mish"
+    }
+  },
+  {
+    "number": 3,
+    "state": "COMPLETE",
+    "value": 0.011144674802944917,
+    "parameters": {
+      "layers": 1,
+      "units_1": 512,
+      "candidate_activation_1": "softplus",
+      "state_activation_1": "linear",
+      "gate_activation_1": "hard_sigmoid",
+      "head_dropout": 0.07429196658207493,
+      "attention_units": 256,
+      "attention_score": "luong",
+      "attention_fusion_activation": "linear"
+    }
+  },
+  {
+    "number": 4,
+    "state": "COMPLETE",
+    "value": 0.01043459966147928,
+    "parameters": {
+      "layers": 2,
+      "units_1": 16,
+      "candidate_activation_1": "softplus",
+      "state_activation_1": "swish",
+      "gate_activation_1": "hard_sigmoid",
+      "units_2": 128,
+      "candidate_activation_2": "softsign",
+      "state_activation_2": "leaky_relu",
+      "gate_activation_2": "sigmoid",
+      "head_dropout": 0.21205817255848675,
+      "attention_units": 128,
+      "attention_score": "bahdanau",
+      "attention_energy_activation": "tanh",
+      "attention_fusion_activation": "tanh"
+    }
+  },
+  {
+    "number": 5,
+    "state": "COMPLETE",
+    "value": 0.012393846012464377,
+    "parameters": {
+      "layers": 2,
+      "units_1": 16,
+      "candidate_activation_1": "softplus",
+      "state_activation_1": "swish",
+      "gate_activation_1": "hard_sigmoid",
+      "units_2": 128,
+      "candidate_activation_2": "softsign",
+      "state_activation_2": "leaky_relu",
+      "gate_activation_2": "hard_sigmoid",
+      "head_dropout": 0.4813600244475879,
+      "attention_units": 128,
+      "attention_score": "bahdanau",
+      "attention_energy_activation": "tanh",
+      "attention_fusion_activation": "tanh"
+    }
+  },
+  {
+    "number": 6,
+    "state": "COMPLETE",
+    "value": 0.026369296508741053,
+    "parameters": {
+      "layers": 2,
+      "units_1": 16,
+      "candidate_activation_1": "gelu",
+      "state_activation_1": "swish",
+      "gate_activation_1": "hard_sigmoid",
+      "units_2": 128,
+      "candidate_activation_2": "softsign",
+      "state_activation_2": "leaky_relu",
+      "gate_activation_2": "sigmoid",
+      "head_dropout": 0.32082054288233364,
+      "attention_units": 16,
+      "attention_score": "bahdanau",
+      "attention_energy_activation": "tanh",
+      "attention_fusion_activation": "relu"
+    }
+  },
+  {
+    "number": 7,
+    "state": "COMPLETE",
+    "value": 0.014053482268201677,
+    "parameters": {
+      "layers": 2,
+      "units_1": 256,
+      "candidate_activation_1": "softsign",
+      "state_activation_1": "mish",
+      "gate_activation_1": "hard_sigmoid",
+      "units_2": 64,
+      "candidate_activation_2": "gelu",
+      "state_activation_2": "relu",
+      "gate_activation_2": "hard_sigmoid",
+      "head_dropout": 0.3185905527176707,
+      "attention_units": 32,
+      "attention_score": "bahdanau",
+      "attention_energy_activation": "swish",
+      "attention_fusion_activation": "swish"
+    }
+  },
+  {
+    "number": 8,
+    "state": "COMPLETE",
+    "value": 0.014132451982124447,
+    "parameters": {
+      "layers": 1,
+      "units_1": 16,
+      "candidate_activation_1": "sigmoid",
+      "state_activation_1": "leaky_relu",
+      "gate_activation_1": "hard_sigmoid",
+      "head_dropout": 0.6872097212055148,
+      "attention_units": 512,
+      "attention_score": "bahdanau",
+      "attention_energy_activation": "gelu",
+      "attention_fusion_activation": "gelu"
+    }
+  },
+  {
+    "number": 9,
+    "state": "COMPLETE",
+    "value": 0.01241084253436777,
+    "parameters": {
+      "layers": 2,
+      "units_1": 64,
+      "candidate_activation_1": "swish",
+      "state_activation_1": "tanh",
+      "gate_activation_1": "hard_sigmoid",
+      "units_2": 256,
+      "candidate_activation_2": "softplus",
+      "state_activation_2": "tanh",
+      "gate_activation_2": "sigmoid",
+      "head_dropout": 0.20324966976837766,
+      "attention_units": 64,
+      "attention_score": "bahdanau",
+      "attention_energy_activation": "softsign",
+      "attention_fusion_activation": "tanh"
+    }
+  },
+  {
+    "number": 10,
+    "state": "COMPLETE",
+    "value": 0.012872075380702041,
+    "parameters": {
+      "layers": 1,
+      "units_1": 32,
+      "candidate_activation_1": "linear",
+      "state_activation_1": "elu",
+      "gate_activation_1": "sigmoid",
+      "head_dropout": 0.487022903493087,
+      "attention_units": 128,
+      "attention_score": "luong",
+      "attention_fusion_activation": "elu"
+    }
+  },
+  {
+    "number": 11,
+    "state": "COMPLETE",
+    "value": 0.011241927244263601,
+    "parameters": {
+      "layers": 1,
+      "units_1": 512,
+      "candidate_activation_1": "softplus",
+      "state_activation_1": "linear",
+      "gate_activation_1": "hard_sigmoid",
+      "head_dropout": 0.15374159365593562,
+      "attention_units": 256,
+      "attention_score": "luong",
+      "attention_fusion_activation": "linear"
+    }
+  },
+  {
+    "number": 12,
+    "state": "COMPLETE",
+    "value": 0.0032467031041565147,
+    "parameters": {
+      "layers": 1,
+      "units_1": 512,
+      "candidate_activation_1": "relu",
+      "state_activation_1": "linear",
+      "gate_activation_1": "hard_sigmoid",
+      "head_dropout": 0.18208930731869,
+      "attention_units": 256,
+      "attention_score": "luong",
+      "attention_fusion_activation": "linear"
+    }
+  },
+  {
+    "number": 13,
+    "state": "COMPLETE",
+    "value": 0.003487011689471094,
+    "parameters": {
+      "layers": 1,
+      "units_1": 512,
+      "candidate_activation_1": "relu",
+      "state_activation_1": "softsign",
+      "gate_activation_1": "hard_sigmoid",
+      "head_dropout": 0.2201750503515372,
+      "attention_units": 64,
+      "attention_score": "luong",
+      "attention_fusion_activation": "softsign"
+    }
+  },
+  {
+    "number": 14,
+    "state": "COMPLETE",
+    "value": 0.004111204165283344,
+    "parameters": {
+      "layers": 1,
+      "units_1": 512,
+      "candidate_activation_1": "relu",
+      "state_activation_1": "softsign",
+      "gate_activation_1": "hard_sigmoid",
+      "head_dropout": 0.43401686866844136,
+      "attention_units": 64,
+      "attention_score": "luong",
+      "attention_fusion_activation": "softsign"
+    }
+  },
+  {
+    "number": 15,
+    "state": "COMPLETE",
+    "value": 0.0035856022916146016,
+    "parameters": {
+      "layers": 1,
+      "units_1": 512,
+      "candidate_activation_1": "relu",
+      "state_activation_1": "relu",
+      "gate_activation_1": "hard_sigmoid",
+      "head_dropout": 0.25745817509291624,
+      "attention_units": 64,
+      "attention_score": "luong",
+      "attention_fusion_activation": "leaky_relu"
+    }
+  },
+  {
+    "number": 16,
+    "state": "COMPLETE",
+    "value": 0.015372080886118472,
+    "parameters": {
+      "layers": 1,
+      "units_1": 512,
+      "candidate_activation_1": "mish",
+      "state_activation_1": "softsign",
+      "gate_activation_1": "hard_sigmoid",
+      "head_dropout": 0.13341967409535732,
+      "attention_units": 32,
+      "attention_score": "luong",
+      "attention_fusion_activation": "sigmoid"
+    }
+  },
+  {
+    "number": 17,
+    "state": "COMPLETE",
+    "value": 0.020471722450218156,
+    "parameters": {
+      "layers": 1,
+      "units_1": 128,
+      "candidate_activation_1": "relu",
+      "state_activation_1": "softsign",
+      "gate_activation_1": "hard_sigmoid",
+      "head_dropout": 0.39423298061458373,
+      "attention_units": 8,
+      "attention_score": "luong",
+      "attention_fusion_activation": "softsign"
+    }
+  },
+  {
+    "number": 18,
+    "state": "COMPLETE",
+    "value": 0.003410193890128583,
+    "parameters": {
+      "layers": 1,
+      "units_1": 256,
+      "candidate_activation_1": "relu",
+      "state_activation_1": "linear",
+      "gate_activation_1": "sigmoid",
+      "head_dropout": 0.6065237959558563,
+      "attention_units": 512,
+      "attention_score": "luong",
+      "attention_fusion_activation": "softsign"
+    }
+  },
+  {
+    "number": 19,
+    "state": "COMPLETE",
+    "value": 0.0034233504561046713,
+    "parameters": {
+      "layers": 1,
+      "units_1": 256,
+      "candidate_activation_1": "relu",
+      "state_activation_1": "linear",
+      "gate_activation_1": "sigmoid",
+      "head_dropout": 0.6501955588921233,
+      "attention_units": 512,
+      "attention_score": "luong",
+      "attention_fusion_activation": "linear"
+    }
+  }
+]
